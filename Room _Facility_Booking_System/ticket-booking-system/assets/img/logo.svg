@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-labelledby="logoTitle">
+    <title id="logoTitle">Room Booking Logo</title>
+    <rect x="8" y="10" width="48" height="44" rx="8" fill="#2563eb"/>
+    <rect x="16" y="18" width="32" height="28" rx="4" fill="#ffffff"/>
+    <path d="M23 24h18M23 31h18M23 38h10" fill="none" stroke="#2563eb" stroke-width="4" stroke-linecap="round"/>
+    <circle cx="45" cy="45" r="9" fill="#15803d"/>
+    <path d="M41 45l3 3 6-7" fill="none" stroke="#ffffff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
